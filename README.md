@@ -8,7 +8,7 @@
 
 ## 页面展示
 
-以下截图来自本项目在本地连接新建演示数据库的运行画面，数据为初始化脚本中的公开样例。
+商品管理截图来自项目连接本地演示数据库后的运行画面。
 
 ### 商品管理
 
@@ -16,7 +16,7 @@
 
 ### 商城客户端（H5）
 
-<img src="document/screenshots/storefront-home.png" alt="商城 H5 首页" width="380">
+<img src="document/screenshots/storefront-overview.png" alt="商城 H5 页面总览，包含首页、品牌详情、商品详情、购物车、创建订单和我的订单" width="760">
 
 ## 功能与改进
 
